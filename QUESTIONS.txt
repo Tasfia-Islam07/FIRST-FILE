@@ -1,0 +1,185 @@
+questions = [
+    {
+        "question": "Which enzyme is used to cut DNA at specific sites?",
+        "options": {"A": "DNA ligase", "B": "DNA polymerase", "C": "Restriction enzyme", "D": "Helicase"},
+        "answer": "C"
+    },
+    {
+        "question": "What is the function of DNA ligase?",
+        "options": {"A": "Replicates DNA", "B": "Cuts DNA", "C": "Joins DNA fragments", "D": "Unwinds DNA"},
+        "answer": "C"
+    },
+    {
+        "question": "PCR is used to:",
+        "options": {"A": "Cut DNA", "B": "Amplify DNA", "C": "Repair DNA", "D": "Edit DNA"},
+        "answer": "B"
+    },
+    {
+        "question": "The first genetically modified organism was:",
+        "options": {"A": "Mouse", "B": "E. coli", "C": "Fruit fly", "D": "Yeast"},
+        "answer": "B"
+    },
+    {
+        "question": "Which vector is commonly used in plant genetic engineering?",
+        "options": {"A": "Lambda phage", "B": "Cosmid", "C": "Ti plasmid", "D": "F plasmid"},
+        "answer": "C"
+    },
+    {
+        "question": "Golden rice is rich in:",
+        "options": {"A": "Iron", "B": "Vitamin A", "C": "Calcium", "D": "Vitamin B"},
+        "answer": "B"
+    },
+    {
+        "question": "Which process introduces foreign DNA into bacterial cells?",
+        "options": {"A": "Replication", "B": "Transduction", "C": "Transformation", "D": "Conjugation"},
+        "answer": "C"
+    },
+    {
+        "question": "Which technique separates DNA fragments by size?",
+        "options": {"A": "Gel electrophoresis", "B": "Centrifugation", "C": "Chromatography", "D": "Spectroscopy"},
+        "answer": "A"
+    },
+    {
+        "question": "Which is not a genetically modified crop?",
+        "options": {"A": "Bt cotton", "B": "Golden rice", "C": "Wheat", "D": "Flavr Savr tomato"},
+        "answer": "C"
+    },
+    {
+        "question": "Which gene gives Bt cotton its pest resistance?",
+        "options": {"A": "Cry gene", "B": "GUS gene", "C": "lacZ gene", "D": "trp gene"},
+        "answer": "A"
+    },
+    {
+        "question": "Which enzyme is used in PCR?",
+        "options": {"A": "Taq polymerase", "B": "Ligase", "C": "Helicase", "D": "Transcriptase"},
+        "answer": "A"
+    },
+    {
+        "question": "The human genome project was completed in:",
+        "options": {"A": "1995", "B": "2000", "C": "2003", "D": "2010"},
+        "answer": "C"
+    },
+    {
+        "question": "Which organism is used in ethanol production?",
+        "options": {"A": "E. coli", "B": "Yeast", "C": "Fungi", "D": "Bacteria"},
+        "answer": "B"
+    },
+    {
+        "question": "What is a transgenic organism?",
+        "options": {"A": "An organism with deleted genes", "B": "A hybrid organism", "C": "An organism with foreign genes", "D": "A cloned organism"},
+        "answer": "C"
+    },
+    {
+        "question": "DNA fingerprinting is based on:",
+        "options": {"A": "Gene sequencing", "B": "RFLP", "C": "PCR", "D": "DNA synthesis"},
+        "answer": "B"
+    },
+    {
+        "question": "Which gas is used in bioreactors for aerobic organisms?",
+        "options": {"A": "Nitrogen", "B": "Carbon dioxide", "C": "Oxygen", "D": "Hydrogen"},
+        "answer": "C"
+    },
+    {
+        "question": "ELISA is used to detect:",
+        "options": {"A": "Proteins", "B": "DNA", "C": "RNA", "D": "Enzymes"},
+        "answer": "A"
+    },
+    {
+        "question": "Which organism naturally transfers genes to plants?",
+        "options": {"A": "Bacillus", "B": "E. coli", "C": "Agrobacterium", "D": "Yeast"},
+        "answer": "C"
+    },
+    {
+        "question": "What is the full form of GMO?",
+        "options": {"A": "Genetically Modified Object", "B": "General Molecular Organism", "C": "Genetically Modified Organism", "D": "Gene Mapping Order"},
+        "answer": "C"
+    },
+    {
+        "question": "Which hormone is produced by genetically engineered bacteria?",
+        "options": {"A": "Insulin", "B": "Adrenaline", "C": "Testosterone", "D": "Estrogen"},
+        "answer": "A"
+    },
+    {
+        "question": "Plasmids are:",
+        "options": {"A": "Organelles", "B": "Proteins", "C": "Circular DNA", "D": "RNA"},
+        "answer": "C"
+    },
+    {
+        "question": "Which technique allows cloning of genes?",
+        "options": {"A": "Blotting", "B": "Spectroscopy", "C": "Gene cloning", "D": "Electroporation"},
+        "answer": "C"
+    },
+    {
+        "question": "The first cloned mammal was:",
+        "options": {"A": "Dolly the sheep", "B": "Snuppy the dog", "C": "Cumulina the mouse", "D": "Masha the goat"},
+        "answer": "A"
+    },
+    {
+        "question": "Which plant hormone is used in tissue culture?",
+        "options": {"A": "Ethylene", "B": "Cytokinin", "C": "Abscisic acid", "D": "Gibberellin"},
+        "answer": "B"
+    },
+    {
+        "question": "CRISPR technology is used for:",
+        "options": {"A": "DNA sequencing", "B": "Gene editing", "C": "DNA amplification", "D": "Protein synthesis"},
+        "answer": "B"
+    },
+    {
+        "question": "Which disease can be diagnosed using PCR?",
+        "options": {"A": "Malaria", "B": "Cancer", "C": "Tuberculosis", "D": "All of the above"},
+        "answer": "D"
+    },
+    {
+        "question": "Recombinant DNA is formed by:",
+        "options": {"A": "Mutations", "B": "Splicing RNA", "C": "Joining DNA from different sources", "D": "Transcription"},
+        "answer": "C"
+    },
+    {
+        "question": "Which country started the Human Genome Project?",
+        "options": {"A": "UK", "B": "USA", "C": "India", "D": "Germany"},
+        "answer": "B"
+    },
+    {
+        "question": "Gene therapy is used to:",
+        "options": {"A": "Treat genetic disorders", "B": "Grow genes", "C": "Clone humans", "D": "Detect viruses"},
+        "answer": "A"
+    },
+    {
+        "question": "Which is not a step in PCR?",
+        "options": {"A": "Denaturation", "B": "Annealing", "C": "Replication", "D": "Extension"},
+        "answer": "C"
+    }
+]
+
+score = 0
+
+for i, q in enumerate(questions):
+    print(f"\nQ{i+1}: {q['question']}")
+    for key, value in q["options"].items():
+        print(f"  {key}. {value}")
+
+    answer = input("Enter your answer (A/B/C/D): ").upper()
+    if answer == q["answer"]:
+        print("Correct!")
+        score += 1
+    else:
+        correct_option = q["options"][q["answer"]]
+        print(f"Wrong. Correct answer: {q['answer']}. {correct_option}")
+
+# Results
+total = len(questions)
+percentage = (score / total) * 100
+
+if percentage >= 80:
+    performance = "Excellent"
+elif percentage >= 60:
+    performance = "Good"
+elif percentage >= 40:
+    performance = "Average"
+else:
+    performance = "Poor"
+
+print("\nQuiz Completed!")
+print(f"Score: {score}/{total}")
+print(f"Percentage: {percentage:.2f}%")
+print(f"Performance: {performance}")
